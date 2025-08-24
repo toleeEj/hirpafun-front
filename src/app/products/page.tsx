@@ -67,6 +67,13 @@ const products = [
     imageUrl: '/images/din.webp',
     min_price: '1500',
   },
+  {
+    id: 5,
+    title: 'place to rest',
+    story: 'for fun .',
+    category: 'resting',
+    imageUrl: '/images/furn.webp',
+  },
 ];
 
 export default function Products() {

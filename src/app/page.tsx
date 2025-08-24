@@ -33,6 +33,13 @@ const featuredProjects = [
     category: 'Dining',
     imageUrl: '/images/din.webp',
   },
+  {
+    id: 5,
+    title: 'place to rest',
+    story: 'for fun .',
+    category: 'resting',
+    imageUrl: '/images/furn.webp',
+  },
 ];
 
 const fadeInUp: Variants = {
